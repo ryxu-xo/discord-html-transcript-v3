@@ -1,0 +1,23 @@
+{
+  "name": "discord-html-transcripts-v3",
+  "version": "3.0.0",
+  "description": "High-performance, TypeScript-based library for generating static HTML Discord transcripts",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "tsc"
+  },
+  "keywords": [
+    "discord",
+    "transcript",
+    "html",
+    "discordjs",
+    "oceanic"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}
